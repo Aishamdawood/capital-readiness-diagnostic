@@ -1,7 +1,7 @@
 # Capital Readiness Diagnostic
 
 ![CI](https://github.com/Aishamdawood/capital-readiness-diagnostic/actions/workflows/ci.yml/badge.svg)
-**[Live demo](https://aishamdawood.github.io/capital-readiness-diagnostic/docs/)** · Python 3.10+ · MIT
+**[Live demo](https://aishamdawood.github.io/capital-readiness-diagnostic/docs/index.html)** · Python 3.10+ · MIT
 
 Is the organization actually **set up to deliver** its capital program? This tool scores six
 dimensions of readiness against the maturity **this specific program needs**, gives a verdict, and
