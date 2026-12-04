@@ -1,0 +1,35 @@
+{
+  "profile": {
+    "concurrent_projects": 8,
+    "local_content": "high",
+    "timeline_pressure": "compressed",
+    "stakeholder_entities": 5,
+    "capex_busd": 15
+  },
+  "answers": {
+    "gov_gates": 3,
+    "gov_owner": 2,
+    "gov_rights": 2,
+    "gov_escalate": 2,
+    "fe_feed": 2,
+    "fe_scope": 3,
+    "fe_baseline": 1,
+    "fe_reqs": 2,
+    "dc_owner_team": 3,
+    "dc_controls": 3,
+    "dc_pmo": 4,
+    "dc_load": 2,
+    "ct_strategy": 3,
+    "ct_vendor": 2,
+    "ct_longlead": 2,
+    "ct_claims": 3,
+    "sc_integrated": 3,
+    "sc_risk": 2,
+    "sc_evm": 3,
+    "sc_warning": 2,
+    "mk_capacity": 2,
+    "mk_local": 3,
+    "mk_labor": 3,
+    "mk_regulator": 2
+  }
+}
